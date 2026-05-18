@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RaktaVahini" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blood_red</item>
+        <item name="colorPrimaryVariant">@color/blood_red_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/blood_red_light</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:statusBarColor">@color/blood_red_dark</item>
+    </style>
+
+    <style name="Theme.RaktaVahini.Splash" parent="Theme.RaktaVahini">
+        <item name="android:windowBackground">@color/blood_red</item>
+    </style>
+
+    <color name="bottom_nav_color">@color/blood_red</color>
+</resources>
